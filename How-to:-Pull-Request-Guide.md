@@ -1,0 +1,2 @@
+- Reviewer/Assignee는 지정하지 마세요.
+- master / feature master 브랜치 외엔 PR을 작성하면 안됩니다.
