@@ -4,3 +4,11 @@ for Contributors
 - [Contribuing to Contribe API](./Contributing-to-Contribe-API)
 - [Coding Guidelines](./Coding-Guidelines)
 - [Branch Policies](./Branch-Policies)
+
+
+#### Discover
+- Roadmap
+- Ubiquitous Language
+
+#### FAQs
+- FAQ
