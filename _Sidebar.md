@@ -8,7 +8,7 @@ for Contributors
 
 #### Discover
 - Roadmap
-- Ubiquitous Language
+- [Ubiquitous Language](./Ubiquitous-Language)
 
 #### FAQs
 - FAQ
