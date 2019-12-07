@@ -10,4 +10,4 @@ Important!
 ----
 - ES Lint가 문제를 제기하지 않는 모든 문법은 허용됩니다.
 - Code Formatting은 오로지 Prettier가 담당합니다.
-- 브랜치 정책을 숙지해두어야 합니다.
+- [Branch Policies](https://github.com/polym-team/contribe-api/wiki/How-to:-Pull-Request-Guide)를 숙지해두어야 합니다.
