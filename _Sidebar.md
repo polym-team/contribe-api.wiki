@@ -10,5 +10,9 @@ for Contributors
 - Roadmap
 - [Ubiquitous Language](./Ubiquitous-Language)
 
+#### Domain
+##### Model
+- [User](./%5BDomain-Model%5D-User)
+
 #### FAQs
 - FAQ
