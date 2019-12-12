@@ -14,6 +14,7 @@
 - timezone: string
     - 모든 타임존의 동작을 보장하도록 한다.
 - language: string
+    - [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
     - 현재는 `en` 만 기본 언어로 동작을 보장하도록 한다.
 - registeredAt?: Date
     - 회원 가입이 완료된 시간. 이메일 인증과 같은 본인 인증을 무사히 거친 뒤에 가입이 완료되면서 해당 필드가 채워져야 한다.
