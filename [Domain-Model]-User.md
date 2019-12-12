@@ -1,0 +1,25 @@
+## User
+- userId: number, unique
+    - 사용자의 고유 아이디로 이용된다.
+- email: string, unique
+    - 최소한의 알림 수단으로 이메일은 메일 서버를 이용한 인증을 거친다.
+- firstName?: string
+- lastName?: string
+- phoneNumber?: string
+    - 다른 알림 수단으로 등록할 수 있는 휴대전화 번호.
+- password: string
+    - SHA-512
+- countryCode: string
+    - [ISO 3166 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
+- timezone: string
+    - 모든 타임존의 동작을 보장하도록 한다.
+- language: string
+    - 현재는 `en` 만 기본 언어로 동작을 보장하도록 한다.
+- registeredAt?: Date
+    - 회원 가입이 완료된 시간. 이메일 인증과 같은 본인 인증을 무사히 거친 뒤에 가입이 완료되면서 해당 필드가 채워져야 한다.
+- unregisteredAt?: Date
+    - 회원 탈퇴 처리 시간.
+- termsAgreedAt?: Date
+    - 이용약관 동의 시간. 논리적으로 createdAt과 다를수 있으나 현재는 동일하도록 구현되어 있다.
+- privacyAgreedAt?: Date
+    - 개인정보 동의 시간. 논리적으로 createdAt과 다를수 있으나 현재는 동일하도록 구현되어 있다.
